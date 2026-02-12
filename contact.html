@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Plaza Hotel - Contact Us</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- Navigation Bar (Sticky) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">
+               🏨 Grand Plaza Hotel
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <div class="container my-5">
+        <h2 class="section-title text-center">Contact Us</h2>
+        <p class="text-center mb-5 lead">We're here to assist you 24/7. Reach out to us anytime!</p>
+        
+        <!-- Two-Column Layout -->
+        <div class="row">
+            <!-- Left Column - Contact Details -->
+            <div class="col-md-6 mb-4">
+                <div class="contact-info">
+                    <h3 class="mb-4" style="color: #0f0f0f;">Get In Touch</h3>
+                    
+                    <div class="mb-4">
+                        <h5 style="color: #d4af37;">📍 Address</h5>
+                        <p class="ms-4">
+                            Marine Drive Road<br>
+                            Ernakulam<br>
+                            Kochi, Kerala 682031<br>
+                            India
+                        </p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 style="color: #d4af37;">📧 Email</h5>
+                        <p class="ms-4">
+                            <strong>Reservations:</strong> reservations@grandplazahotel.com<br>
+                            <strong>General Inquiries:</strong> info@grandplazahotel.com<br>
+                            <strong>Careers:</strong> careers@grandplazahotel.com
+                        </p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 style="color: #d4af37;">📞 Phone</h5>
+                        <p class="ms-4">
+                            <strong>Front Desk:</strong> +91 (484) 301-2345<br>
+                            <strong>Reservations:</strong> +91 (484) 301-2346<br>
+                            <strong>Toll Free:</strong> 1-800-GRAND-PLAZA
+                        </p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 style="color: #d4af37;">🕐 Hours</h5>
+                        <p class="ms-4">
+                            <strong>Front Desk:</strong> 24/7 Available<br>
+                            <strong>Check-in:</strong> 3:00 PM<br>
+                            <strong>Check-out:</strong> 12:00 PM<br>
+                            <strong>Concierge:</strong> 24/7 Available
+                        </p>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h5 style="color: #1a5f7a;">Follow Us</h5>
+                        <div class="ms-4 mt-3">
+                            <a href="#" class="btn btn-outline-primary btn-sm me-2">Facebook</a>
+                            <a href="#" class="btn btn-outline-info btn-sm me-2">Twitter</a>
+                            <a href="#" class="btn btn-outline-danger btn-sm me-2">Instagram</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Column - Google Maps -->
+            <div class="col-md-6 mb-4">
+                <div style="height: 100%; min-height: 500px;">
+                    <!-- Google Maps Embed - Marine Drive, Kochi, Kerala -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.2865445447!2d76.26618931479582!3d9.966064992861846!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d514abec6bf%3A0xbd582caa5844192!2sMarine%20Drive%2C%20Ernakulam%2C%20Kochi%2C%20Kerala!5e0!3m2!1sen!2sin!4v1639234567890!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; min-height: 500px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="row mt-5">
+            <div class="col-md-12">
+                <div class="text-center p-5" style="background: linear-gradient(135deg, #1a5f7a 0%, #159895 100%); border-radius: 20px; color: white;">
+                    <h3 class="mb-3">Ready to Book Your Stay?</h3>
+                    <p class="mb-4">Experience luxury and comfort at Grand Plaza Hotel. Reserve your room today!</p>
+                    <button class="btn btn-warning btn-lg" onclick="navigateTo('register.html')">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">&copy; <span id="currentYear"></span> Grand Plaza Hotel & Suites. All Rights Reserved.</p>
+            <p class="mb-0">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a
+    

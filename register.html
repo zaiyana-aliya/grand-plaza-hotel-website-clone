@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Plaza Hotel - Register</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Custom JS - Loaded early to make navigateTo available -->
+    <script>
+        // Navigate function must be available immediately
+        function navigateTo(page) {
+            console.log('Navigating to:', page);
+            window.location.href = page;
+        }
+    </script>
+</head>
+<body>
+    
+    <!-- Navigation Bar (Sticky) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">
+                🏨 Grand Plaza Hotel
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Registration Form Section -->
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div style="background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h2 class="section-title text-center">Guest Registration</h2>
+                    <p class="text-center mb-4 lead">Complete your booking at Grand Plaza Hotel</p>
+                    
+                    <!-- Registration Form -->
+                    <form id="registrationForm" action="thankyou.html" method="get">
+                        
+                        <!-- Full Name -->
+                        <div class="mb-3">
+                            <label for="fullName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="your@email.com" required>
+                            <div class="form-text">We'll send your booking confirmation to this email.</div>
+                        </div>
+                        
+                        <!-- Password -->
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Password <span class="text-danger">*</span></label>
+                            <input type="password" class="form-control" id="password" name="password" placeholder="Create a secure password" required>
+                            <div class="form-text">Minimum 6 characters required.</div>
+                        </div>
+                        
+                        <!-- Gender -->
+                        <div class="mb-3">
+                            <label class="form-label">Gender <span class="text-danger">*</span></label>
+                            <div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="male" value="male" required>
+                                    <label class="form-check-label" for="male">Male</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="female" value="female" required>
+                                    <label class="form-check-label" for="female">Female</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="other" value="other" required>
+                                    <label class="form-check-label" for="other">Other</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Country -->
+                        <div class="mb-3">
+                            <label for="country" class="form-label">Country <span class="text-danger">*</span></label>
+                            <select class="form-select" id="country" name="country" required>
+                                <option value="" selected disabled>Select your country</option>
+                                <option value="india">India</option>
+                                <option value="usa">United States</option>
+                                <option value="uk">United Kingdom</option>
+                                <option value="canada">Canada</option>
+                                <option value="australia">Australia</option>
+                                <option value="germany">Germany</option>
+                                <option value="france">France</option>
+                                <option value="japan">Japan</option>
+                                <option value="singapore">Singapore</option>
+                                <option value="uae">United Arab Emirates</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Interests / Amenities -->
+                        <div class="mb-3">
+                            <label class="form-label">Amenities of Interest</label>
+                            <div class="form-text mb-2">Select the facilities you'd like to use during your stay</div>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="interests" value="spa" id="spa">
+                                <label class="form-check-label" for="spa">
+                                    Spa & Wellness Center
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="interests" value="dining" id="dining">
+                                <label class="form-check-label" for="dining">
+                                    Fine Dining Restaurant
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="interests" value="pool" id="pool">
+                                <label class="form-check-label" for="pool">
+                                    Infinity Swimming Pool
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="interests" value="gym" id="gym">
+                                <label class="form-check-label" for="gym">
+                                    Fitness Center & Gym
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="interests" value="tours" id="tours">
+                                <label class="form-check-label" for="tours">
+                                    City Tours & Excursions
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Profile Picture -->
+                        <div class="mb-4">
+                            <label for="profilePic" class="form-label">Guest Photo</label>
+                            <input class="form-control" type="file" id="profilePic" name="profilePic" accept="image/*">
+                            <div class="form-text">Upload a photo for check-in identification (optional)</div>
+                        </div>
+                        
+                        <!-- Terms and Conditions -->
+                        <div class="mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="terms" required>
+                                <label class="form-check-label" for="terms">
+                                    I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a> <span class="text-danger">*</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Buttons -->
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                            <button type="submit" class="btn btn-primary btn-lg px-5">
+                                Complete Booking
+                            </button>
+                            <button type="reset" class="btn btn-secondary btn-lg px-5">
+                                Reset Form
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">&copy; <span id="currentYear"></span> Grand Plaza Hotel & Suites. All Rights Reserved.</p>
+            <p class="mb-0">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a> | 
+                <a href="contact.html">Contact Us</a>
+            </p>
+            <p class="mt-2"><em>Your Luxury Destination</em></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+    
+</body>
+</html>

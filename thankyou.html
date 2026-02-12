@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Plaza Hotel - Thank You</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Custom JS - Loaded early to make navigateTo available -->
+    <script>
+        // Navigate function must be available immediately
+        function navigateTo(page) {
+            console.log('Navigating to:', page);
+            window.location.href = page;
+        }
+    </script>
+</head>
+<body>
+    
+    <!-- Navigation Bar (Sticky) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">
+                🏨 Grand Plaza Hotel
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Thank You Section -->
+    <div class="thank-you-container">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10">
+                    <div class="thank-you-box">
+                        <!-- Success Icon -->
+                        <div class="thank-you-icon">
+                            ✅
+                        </div>
+                        
+                        <!-- Main Message -->
+                        <h1 class="display-4 mb-4">Thank you for registering!</h1>
+                        
+                        <!-- Additional Message -->
+                        <p class="lead mb-4">
+                            Your booking at <strong>Grand Plaza Hotel</strong> has been successfully received.
+                        </p>
+                        
+                        <div class="mb-4 p-4" style="background: #f8f5f0; border-radius: 15px;">
+                            <h5 style="color: #1a5f7a;" class="mb-3">What's Next?</h5>
+                            <p class="mb-2">✉️ A confirmation email has been sent to your inbox</p>
+                            <p class="mb-2">📱 Our team will contact you within 24 hours</p>
+                            <p class="mb-0">🎉 Get ready for an unforgettable luxury experience!</p>
+                        </div>
+                        
+                        <p class="text-muted mb-4">
+                            Need assistance? Our 24/7 concierge team is always here to help.<br>
+                            Call us at <strong>+91 (22) 1234-5678</strong> or email <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="93fafdf5fcd3f4e1f2fdf7e3fff2e9f2fbfce7f6ffbdf0fcfe">[email&#160;protected]</a></strong>
+                        </p>
+                        
+                        <!-- Return to Home Button -->
+                        <div class="mt-4">
+                            <a href="home.html" class="btn btn-primary btn-lg px-5">
+                                Return to Home
+                            </a>
+                        </div>
+                        
+                        <!-- Additional Quick Links -->
+                        <div class="mt-4">
+                            <p class="mb-2">Explore More:</p>
+                            <a href="about.html" class="btn btn-outline-secondary btn-sm me-2">About Us</a>
+                            <a href="contact.html" class="btn btn-outline-secondary btn-sm">Contact</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">&copy; <span id="currentYear"></span> Grand Plaza Hotel & Suites. All Rights Reserved.</p>
+            <p class="mb-0">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a> | 
+                <a href="contact.html">Contact Us</a>
+            </p>
+            <p class="mt-2"><em>Your Luxury Destination</em></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/clou
